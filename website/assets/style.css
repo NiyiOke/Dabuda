@@ -3,7 +3,7 @@
     --color-gold: #FFD700;
     --color-white: #FFFFFF;
     --color-gray: #E6E8EC;
-    --font-family: 'Inter', 'Source Sans Pro', sans-serif;
+    --font-family: 'Inter', 'Source Sans Pro', system-ui, sans-serif;
 }
 
 body {
