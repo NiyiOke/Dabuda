@@ -9,6 +9,6 @@ This repository contains a simple static website that introduces Nigeria's NIN�
 - `lender-onboarding.html` – Information for banks and fintechs
 - `compliance.html` – Data protection and compliance summary
 - `resources.html` – Links to downloads and media
-- `contact.html` – Contact form
+- `contact.html` – Contact availability
 
 To view the website locally, open `website/index.html` in your browser.
